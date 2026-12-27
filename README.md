@@ -14,6 +14,6 @@ Open `index.html` in a modern browser. No build step or external service is requ
 
 ## Publish
 
-This repository is configured for GitHub Pages from the `main` branch root. Once Pages finishes its first deployment, the site is available at:
+The GitHub Actions workflow deploys the site to GitHub Pages when changes are pushed to `main`. Once the first deployment succeeds, the site is available at:
 
 https://milosofea-bit.github.io/borang-transit-pbd/
